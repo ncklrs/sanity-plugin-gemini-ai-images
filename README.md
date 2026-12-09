@@ -362,8 +362,8 @@ This is a monorepo containing multiple packages:
 
 ## Requirements
 
-- Node.js >= 20.0.0
-- Sanity Studio v4
+- Node.js >= 22.12 (the adapters still support Node.js >= 20.0.0)
+- Sanity Studio v5, v6 (6.27 or later) or v7
 - Google Gemini API key
 
 ## Security Notes
