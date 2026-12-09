@@ -12,10 +12,11 @@ npm install sanity-plugin-gemini-ai-images
 
 | Sanity Version | React Version |
 |----------------|---------------|
-| v3.x, v4.x     | ^18.0.0       |
 | v5.x           | ^19.2.0       |
+| v6.x (6.27+)   | ^19.2.2       |
+| v7.x           | ^19.3.1       |
 
-> **Note:** Sanity v5 requires React 19.2 or later. If using Sanity v3 or v4, React 18.x is supported.
+> **Note:** Sanity v3 and v4 are no longer supported, and the plugin requires Node.js 22.12 or later.
 
 **Note**: This is the core plugin only. You also need an adapter for your backend framework:
 
